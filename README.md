@@ -1,7 +1,10 @@
 Some of the slides from the [Copy When Uncertain Presentation.pdf](Copy When Uncertain Presentation.pdf) of this project:
+
 ![Logo](readme_imgs/Fig1.png) 
 ![Icon](readme_imgs/Fig2.png)
-
+![Logo](readme_imgs/Fig3.png) 
+![Icon](readme_imgs/Fig4.png)
+![Icon](readme_imgs/Fig5.png)
 
 Steps to run the package:
 1) Dwonload the project and copy the content into new folder cr_week12_test 
