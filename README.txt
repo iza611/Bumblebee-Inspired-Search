@@ -1,3 +1,8 @@
+Some of the slides from the [Copy When Uncertain Presentation.pdf](Copy When Uncertain Presentation.pdf) of this project:
+![Logo](readme_imgs/Fig1.png) 
+![Icon](readme_imgs/Fig2.png)
+
+
 Steps to run the package:
 1) Dwonload the project and copy the content into new folder cr_week12_test 
 2) Place the cr_week12_test folder inside directory ~/your_ws/src 
