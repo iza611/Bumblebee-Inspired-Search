@@ -1,4 +1,4 @@
-Some of the slides from the [Copy When Uncertain Presentation.pdf](Copy When Uncertain Presentation.pdf) of this project:
+Some of the slides from the [presentation.pdf](presentation.pdf) of this project:
 
 ![Logo](readme_imgs/Fig1.png) 
 ![Icon](readme_imgs/Fig2.png)
